@@ -65,7 +65,7 @@ export default function Experience() {
               {/* Right Column: Details */}
               <div className="md:col-span-3 flex flex-col">
                 <h4 className="text-2xl font-bold text-text-primary tracking-tight mb-1 group-hover/item:text-text-primary transition-colors">{exp.role}</h4>
-                <h5 className="text-sm font-bold text-text-secondary tracking-wide uppercase mb-6">{exp.company}</h5>
+                <h5 className="text-sm font-bold text-text-secondary tracking-wide uppercase mb-6">{exp.company.startsWith("MIWAYS") && <img src="/images/miways.png" alt="MIWAYS logo" className="inline-block w-12 h-12 rounded-lg mr-3 align-middle" />}{exp.company}</h5>
 
                 <p className="text-base text-text-secondary font-medium leading-relaxed mb-6">{exp.description}</p>
 
