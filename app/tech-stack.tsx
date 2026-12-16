@@ -55,15 +55,15 @@ const techCategories = [
     "technologies": [
       {
         "name": "Java",
-        "svg": ""
+        "svg": "./icons/java.svg"
       },
       {
         "name": "JavaScript",
-        "svg": ""
+        "svg": "./icons/javascript.svg"
       },
       {
         "name": "TypeScript",
-        "svg": ""
+        "svg": "./icons/typescript.svg"
       }
     ]
   },
@@ -73,23 +73,23 @@ const techCategories = [
     "technologies": [
       {
         "name": "Spring Boot",
-        "svg": ""
+        "svg": "./icons/spring.svg"
       },
       {
         "name": "REST APIs",
-        "svg": ""
+        "svg": "./icons/rest.svg"
       },
       {
         "name": "OOP",
-        "svg": ""
+        "svg": "./icons/oop.svg"
       },
       {
         "name": "Dependency Injection",
-        "svg": ""
+        "svg": "./icons/di.svg"
       },
       {
         "name": "Layered Architecture",
-        "svg": ""
+        "svg": "./icons/layers.svg"
       }
     ]
   },
@@ -125,7 +125,7 @@ const techCategories = [
       },
       {
         "name": "Supabase",
-        "svg": ""
+        "svg": "./icons/supabase.svg"
       }
     ]
   },
@@ -143,27 +143,27 @@ const techCategories = [
       },
       {
         "name": "IntelliJ IDEA",
-        "svg": ""
+        "svg": "./icons/intellij.svg"
       },
       {
         "name": "VS Code",
-        "svg": ""
+        "svg": "./icons/vscode.svg"
       },
       {
         "name": "MQTT",
-        "svg": ""
+        "svg": "./icons/mqtt.svg"
       },
       {
         "name": "HiveMQ Cloud",
-        "svg": ""
+        "svg": "./icons/hivemq.svg"
       },
       {
         "name": "Bun",
-        "svg": ""
+        "svg": "./icons/bun.svg"
       },
       {
         "name": "ESP32",
-        "svg": ""
+        "svg": "./icons/esp32.svg"
       }
     ]
   }
