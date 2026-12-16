@@ -40,6 +40,7 @@
   --color-text-secondary: var(--text-secondary);
   --color-button-hover: var(--button-hover);
   --color-neon: var(--neon-color);
+  --font-poppins: "Poppins", "Segoe UI", Arial, sans-serif;
   --font-sans: var(--font-poppins);
   --font-mono: var(--font-geist-mono);
   --color-button-hero: var(--button-hero);
