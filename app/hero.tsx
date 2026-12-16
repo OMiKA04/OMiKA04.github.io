@@ -9,7 +9,7 @@ export default function Hero() {
   const [subIndex, setSubIndex] = useState(0)
   const [deleting, setDeleting] = useState(false)
 
-  const texts = useMemo(() => ["Software Developer", "Software Tester", "CS Undergraduate"], [])
+  const texts = useMemo(() => ["Backend Developer", "Software Developer", "CS Undergraduate"], [])
 
   const handleScroll = (id: string) => {
     const section = document.getElementById(id)
@@ -63,7 +63,7 @@ export default function Hero() {
             </div>
 
             <div className="max-w-xl mt-4">
-              <p className="text-text-secondary text-base md:text-lg leading-relaxed font-medium">I build database-backed applications and test them carefully. I’m looking for a junior software engineer role.</p>
+              <p className="text-text-secondary text-base md:text-lg leading-relaxed font-medium">I work with Java, Spring Boot, REST APIs and relational databases, with project experience in IoT and cloud-connected systems.</p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
@@ -114,7 +114,7 @@ const quickStatsList = [
     ),
   },
   {
-    message: "Java and Python",
+    message: "Java and Spring Boot",
     icon: (
       <svg className="w-5 md:w-6 text-text-background" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
         <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="m8 8-4 4 4 4m8 0 4-4-4-4m-2-3-4 14" />

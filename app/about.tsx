@@ -6,8 +6,9 @@ export default function About() {
       <div className="px-6 md:px-12 grid md:grid-cols-3 gap-10 items-center">
         <Image src="/images/hero.webp" alt="Omika Dulwan" width={720} height={899} className="rounded-2xl" />
         <div className="md:col-span-2 text-text-secondary leading-relaxed space-y-5">
-          <p>I’m a Computer Science undergraduate at the University of Westminster, with a foundation year from the Informatics Institute of Technology.</p>
-          <p>I work mainly with Java, Python and MySQL. I enjoy debugging and working in a team.</p>
+          <p>I’m a second-year BSc (Hons) Computer Science undergraduate at the University of Westminster, interested in backend engineering and full-stack development.</p>
+          <p>I’m currently learning React, Node.js, Express and MongoDB, along with cloud and DevOps fundamentals.</p>
+          <p>My studies include object-oriented programming, enterprise application development, software engineering, database management, requirements engineering and system architecture.</p>
           <p className="text-text-primary font-semibold">Omika Dulwan, Sri Lanka</p>
         </div>
       </div>

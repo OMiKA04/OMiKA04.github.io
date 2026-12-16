@@ -58,34 +58,112 @@ const techCategories = [
         "svg": ""
       },
       {
-        "name": "Python",
-        "svg": ""
-      },
-      {
         "name": "JavaScript",
         "svg": ""
       },
       {
-        "name": "HTML5",
-        "svg": "./icons/html.svg"
-      },
-      {
-        "name": "CSS3",
-        "svg": "./icons/css.svg"
+        "name": "TypeScript",
+        "svg": ""
       }
     ]
   },
   {
-    "title": "Backend and data",
-    "description": "Servers and storage.",
+    "title": "Backend",
+    "description": "Services and architecture.",
     "technologies": [
       {
         "name": "Spring Boot",
         "svg": ""
       },
       {
+        "name": "REST APIs",
+        "svg": ""
+      },
+      {
+        "name": "OOP",
+        "svg": ""
+      },
+      {
+        "name": "Dependency Injection",
+        "svg": ""
+      },
+      {
+        "name": "Layered Architecture",
+        "svg": ""
+      }
+    ]
+  },
+  {
+    "title": "Frontend",
+    "description": "Fundamentals, with React in progress.",
+    "technologies": [
+      {
+        "name": "HTML",
+        "svg": "./icons/html.svg"
+      },
+      {
+        "name": "CSS",
+        "svg": "./icons/css.svg"
+      },
+      {
+        "name": "React (learning)",
+        "svg": "./icons/react.svg"
+      }
+    ]
+  },
+  {
+    "title": "Databases",
+    "description": "Where the data lives.",
+    "technologies": [
+      {
         "name": "MySQL",
         "svg": "./icons/mysql.svg"
+      },
+      {
+        "name": "PostgreSQL",
+        "svg": "./icons/postgresql.svg"
+      },
+      {
+        "name": "Supabase",
+        "svg": ""
+      }
+    ]
+  },
+  {
+    "title": "Tools and IoT",
+    "description": "What I build with.",
+    "technologies": [
+      {
+        "name": "Git",
+        "svg": "./icons/git.svg"
+      },
+      {
+        "name": "GitHub",
+        "svg": "./icons/github.svg"
+      },
+      {
+        "name": "IntelliJ IDEA",
+        "svg": ""
+      },
+      {
+        "name": "VS Code",
+        "svg": ""
+      },
+      {
+        "name": "MQTT",
+        "svg": ""
+      },
+      {
+        "name": "HiveMQ Cloud",
+        "svg": ""
+      },
+      {
+        "name": "Bun",
+        "svg": ""
+      },
+      {
+        "name": "ESP32",
+        "svg": ""
       }
     ]
   }

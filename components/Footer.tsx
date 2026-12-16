@@ -14,7 +14,8 @@ export default function Footer() {
             Built with Next.js & Tailwind CSS
           </p>
         </div>
-        </div>
+        <div className="flex gap-6 text-sm font-semibold text-text-secondary"><a href="https://github.com/OMiKA04" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/omika-gamage-198123324/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+      </div>
     </footer>
   )
 }
