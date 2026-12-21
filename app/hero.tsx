@@ -74,6 +74,7 @@ export default function Hero() {
                 </svg>
               </button>
               <a href="mailto:omikad4@gmail.com" className="text-sm md:text-base font-bold border-2 border-text-secondary/20 text-text-primary px-8 py-4 rounded-xl text-center">Contact Me</a>
+              <a href="/Omika-Dulwan-CV.pdf" download className="text-sm md:text-base font-bold border-2 border-text-secondary/20 text-text-primary px-8 py-4 rounded-xl text-center">Download CV</a>
             </div>
 
             </div>
