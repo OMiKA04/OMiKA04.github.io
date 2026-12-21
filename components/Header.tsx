@@ -92,7 +92,7 @@ export default function Header() {
 
             <div className="flex items-center gap-4">
               <button
-                className="cursor-pointer text-text-secondary hover:text-text-primary transition-colors"
+                aria-label="Toggle theme" className="cursor-pointer text-text-secondary hover:text-text-primary transition-colors p-2 -m-2"
                 onClick={() => {
                   toggleTheme()
                 }}
@@ -108,7 +108,7 @@ export default function Header() {
                 )}
               </button>
 
-              <button className="md:hidden text-text-secondary" onClick={() => setIsOpen(!isOpen)}>
+              <button aria-label="Menu" aria-expanded={isOpen} className="md:hidden text-text-secondary p-2 -m-2" onClick={() => setIsOpen(!isOpen)}>
                 <svg className="w-6 md:w-7" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
                    <path stroke="currentColor" strokeLinecap="round" strokeWidth="2" d="M5 7h14M5 12h14M5 17h14" />
                 </svg>
