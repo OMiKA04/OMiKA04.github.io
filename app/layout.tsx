@@ -12,7 +12,7 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "Omika Dulwan | Portfolio",
   description: "Portfolio of Omika Dulwan, Computer Science undergraduate.",
-  icons: { icon: "/images/hero.webp" },
+  icons: { icon: "/images/portfolio-profile.webp" },
 }
 
 export default function RootLayout({
