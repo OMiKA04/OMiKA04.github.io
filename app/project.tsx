@@ -204,6 +204,15 @@ export default function Project() {
 
                 {/* Modal Content */}
                 <div className="p-6 md:p-8 overflow-y-auto flex-grow custom-scrollbar">
+                  {activeProject.images.length > 0 && (
+                    <div key={activeProject.index} tabIndex={0} aria-label={`${activeProject.title} photos`} className="flex gap-3 overflow-x-auto snap-x snap-mandatory pb-3 mb-8">
+                      {activeProject.images.map((src, i) => (
+                        <div key={src} className={`relative flex-shrink-0 snap-center aspect-[16/10] rounded-xl bg-text-secondary/5 ${activeProject.images.length > 1 ? "w-[90%]" : "w-full"}`}>
+                          <Image src={src} alt={`${activeProject.title} photo ${i + 1}`} fill className="object-contain" />
+                        </div>
+                      ))}
+                    </div>
+                  )}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-10 pb-8 border-b border-text-secondary/10">
                     <div>
                       <span className="text-xs font-bold tracking-widest text-text-secondary uppercase block mb-3">Created</span>
