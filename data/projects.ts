@@ -3,7 +3,7 @@
 const rows: [string, string, string, string[], string?][] = [
   ["Nautix Aquarium IoT", "Backend and cloud lead on a university group project: an IoT system that monitors water temperature, pH and turbidity, sending ESP32 telemetry over MQTT to a cloud database.", "Ongoing", ["TypeScript", "Bun", "MQTT", "HiveMQ Cloud", "Supabase", "PostgreSQL", "ESP32"]],
   ["SpendFolio", "A personal expense tracker with REST endpoints to create, view, update, delete and filter transactions by category and date.", "Completed", ["Java", "Spring Boot", "MySQL"], "https://github.com/OMiKA04/SpendFolio"],
-  ["Course Enrolment Management", "Coursework application managing students, lecturers, modules and enrolments, with rules for module capacity and semester credit limits.", "Ongoing", ["Java", "Spring Boot"], "https://github.com/OMiKA04/Course-Enrolment-Management"],
+  ["Course Enrolment Management", "Coursework application managing students, lecturers, modules and enrolments, with rules for module capacity and semester credit limits.", "Ongoing", ["Java", "Spring Boot"]],
   ["Flight Data Analysis", "Filtering and reporting on flight datasets.", "Completed", ["Python"]],
   ["OceanAct Website", "A responsive team website where I built interface components.", "Completed", ["HTML", "CSS", "JavaScript"]],
 ]

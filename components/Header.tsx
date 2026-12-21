@@ -157,7 +157,7 @@ const shortCut = [
     link: "projects",
   },
   {
-    name: "Contacts",
+    name: "Contact",
     link: "contact",
   },
 ]
